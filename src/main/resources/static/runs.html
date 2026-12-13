@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Runs · RelayAI</title><link rel="stylesheet" href="/css/style.css"></head>
+<body><header class="shell"><a class="brand" href="/">Relay<span>AI</span></a><nav aria-label="Console"><a href="/index.html">Overview</a><a href="/workflows.html">Workflows</a><a href="/runs.html" aria-current="page">Runs</a><a href="/approvals.html">Approvals</a></nav></header>
+<main class="shell">
+<div class="heading"><h1>Runs</h1><p>Follow run status and inspect the inputs, outputs, and attempts at each step.</p></div>
+<form id="access" class="access"><label for="token">Access token</label><input id="token" type="password" autocomplete="off" required><button type="submit">Connect</button></form>
+<p id="notice" role="status" aria-live="polite"></p>
+<div class="workspace"><section><div class="actions"><h2>Recent runs</h2><button class="secondary" id="refresh">Refresh</button></div><div class="table-wrap"><table><thead><tr><th>Workflow / Run</th><th>Status</th></tr></thead><tbody id="runs"></tbody></table></div></section>
+<section><div class="actions"><h2>Run trace</h2><button class="danger" id="cancel" hidden>Cancel run</button></div><p id="runSummary">Select a run to inspect its trace.</p><div id="trace"></div></section></div>
+</main><script type="module" src="/js/runs.js"></script></body></html>

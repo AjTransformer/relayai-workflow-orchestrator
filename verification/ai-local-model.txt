@@ -1,0 +1,1 @@
+Local Qwen2.5 0.5B: pay_001 initially timed out. On retry the model produced schema-valid JSON with category refund_request (219 tokens), not the expected complaint. Relay paused at the human approval gate; no refund was dispatched. This is not a passing classification demo.

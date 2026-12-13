@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+*.sqlite
+*.sqlite3
+*.db
+
+target/
+.env
+.env.local
+.idea/

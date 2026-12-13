@@ -1,0 +1,1 @@
+pay_001 (run_07ced278-02c0-4b55-b615-7ce4822cc89e): failed; category=None; tokens=0; reason=AI provider rejected the request; verify model, credentials and quota

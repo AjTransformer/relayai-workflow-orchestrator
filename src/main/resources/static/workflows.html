@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workflows · RelayAI</title><link rel="stylesheet" href="/css/style.css"></head>
+<body><header class="shell"><a class="brand" href="/">Relay<span>AI</span></a><nav aria-label="Console"><a href="/index.html">Overview</a><a href="/workflows.html" aria-current="page">Workflows</a><a href="/runs.html">Runs</a><a href="/approvals.html">Approvals</a></nav></header>
+<main class="shell">
+<div class="heading"><h1>Workflows</h1><p>Edit draft definitions, publish them, and start runs.</p></div>
+<form id="access" class="access"><label for="token">Access token</label><input id="token" type="password" autocomplete="off" required><button type="submit">Connect</button></form>
+<p id="notice" role="status" aria-live="polite"></p>
+<div class="workspace"><section><h2>Definitions</h2><div id="workflows" class="list"></div><button type="button" id="new">New draft</button></section>
+<section><h2 id="editorTitle">New draft</h2><label for="definition">Workflow JSON</label><textarea id="definition" rows="18" spellcheck="false"></textarea><div class="actions"><button id="save">Save draft</button><button id="publish" class="secondary" disabled>Publish</button></div>
+<h2>Start a run</h2><label for="sample">Sample input</label><select id="sample"><option value="">Custom input</option></select><label for="input">Input JSON</label><textarea id="input" rows="6" spellcheck="false">{}</textarea><button id="trigger" disabled>Trigger run</button></section></div>
+</main><script type="module" src="/js/workflows.js"></script></body></html>

@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!pom.xml
+!src/
+!src/**
+!data/
+!data/**
+!scripts/
+!scripts/mock_world.py

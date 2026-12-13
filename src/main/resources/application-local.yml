@@ -1,0 +1,3 @@
+# Opt-in convenience for local development. Override via RELAY_TOKEN if desired.
+relay:
+  token: ${RELAY_TOKEN:relay-demo-local}

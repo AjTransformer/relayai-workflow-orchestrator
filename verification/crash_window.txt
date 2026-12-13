@@ -1,0 +1,6 @@
+Killed JVM 17132 after ledger execution and before checkpoint for run_193e6903-6622-4b7b-97f8-6d6d09d0ca4d
+Restarted JVM 17656; expired attempt interrupted, replay attempt succeeded
+Ledger entries checked: 2 (executed: 1, replays absorbed: 1, rejected: 0)
+  chat.message: 1 executed
+
+PASS: every side effect executed exactly once.

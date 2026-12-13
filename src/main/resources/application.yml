@@ -1,0 +1,27 @@
+server:
+  address: ${RELAY_BIND:127.0.0.1}
+  port: ${PORT:8080}
+spring:
+  config:
+    import: 'optional:file:./.env[.properties]'
+  datasource:
+    url: ${RELAY_DB_URL:jdbc:mysql://127.0.0.1:3306/relay_db?connectionTimeZone=UTC}
+    username: ${RELAY_DB_USER:relay}
+    password: ${RELAY_DB_PASSWORD:}
+    hikari:
+      connection-init-sql: "SET time_zone = '+00:00'"
+      data-source-properties:
+        # Read legacy MySQL zero timestamps as missing values.
+        zeroDateTimeBehavior: CONVERT_TO_NULL
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+relay:
+  token: ${RELAY_TOKEN:}
+  mock-world: ${MOCK_WORLD_URL:http://localhost:9210}
+  model:
+    key: ${OPENROUTER_API_KEY:}
+    fallback-key: ${OPENAI_API_KEY:}
+    base-url: ${OPENAI_BASE_URL:${RELAY_AI_BASE_URL:https://api.openai.com}}
+    name: ${RELAY_AI_MODEL:gpt-4o-mini}

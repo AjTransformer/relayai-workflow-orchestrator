@@ -1,0 +1,5 @@
+Run run_d9e7d2f9-c182-42af-a2f7-e81f86540aed failed after three bounded HTTP 503 attempts.
+Attempt 1: 2026-12-12T15:28:58.528+00:00 (Mock world returned HTTP 503)
+Attempt 2: 2026-12-12T15:28:59.352+00:00 (Mock world returned HTTP 503)
+Attempt 3: 2026-12-12T15:29:00.563+00:00 (Mock world returned HTTP 503)
+New run run_bf34d3dc-3890-4b8f-b38e-60ce20ecb107 succeeded after the dependency was restored.

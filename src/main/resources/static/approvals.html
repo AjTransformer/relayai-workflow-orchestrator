@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Approvals · RelayAI</title><link rel="stylesheet" href="/css/style.css"></head>
+<body><header class="shell"><a class="brand" href="/">Relay<span>AI</span></a><nav aria-label="Console"><a href="/index.html">Overview</a><a href="/workflows.html">Workflows</a><a href="/runs.html">Runs</a><a href="/approvals.html" aria-current="page">Approvals</a></nav></header>
+<main class="shell">
+<div class="heading"><h1>Approvals</h1><p>Approve a run to continue it, or reject it to cancel it.</p></div>
+<form id="access" class="access"><label for="token">Access token</label><input id="token" type="password" autocomplete="off" required><button type="submit">Connect</button></form>
+<p id="notice" role="status" aria-live="polite"></p>
+<section><div class="actions"><h2>Pending decisions</h2><button class="secondary" id="refresh">Refresh</button></div><div id="approvals" class="list"></div></section>
+</main><script type="module" src="/js/approvals.js"></script></body></html>

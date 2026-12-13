@@ -1,0 +1,6 @@
+relay:
+  worker:
+    poll-ms: 600000
+  token: relay-test
+  model:
+    key: ""

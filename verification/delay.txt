@@ -1,0 +1,7 @@
+Killed JVM 24184 during pack_delay for run_29c7053a-dee0-4e03-9468-b1cdeae9c052
+Restarted JVM 24260; same run succeeded with four checkpoints
+Ledger entries checked: 3 (executed: 3, replays absorbed: 0, rejected: 0)
+  email.send: 2 executed
+  shipment.create: 1 executed
+
+PASS: every side effect executed exactly once.
