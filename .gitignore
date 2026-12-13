@@ -8,3 +8,6 @@ target/
 .env
 .env.local
 .idea/
+
+
+.env
